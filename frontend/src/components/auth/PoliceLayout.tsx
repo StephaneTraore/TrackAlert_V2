@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { ArrowLeft, Shield } from "lucide-react";
+import { Shield } from "lucide-react";
 import { Link } from "react-router-dom";
 import { cn } from "@/lib/utils";
 import PaperCut from "./PaperCut";
@@ -39,9 +39,8 @@ const PoliceLayout = ({ title, subtitle, imageSide = "right", children }: Police
             </Link>
             <Link
               to="/"
-              className={cn("flex min-h-11 items-center gap-2 rounded-md text-sm font-medium hover:underline", focusRing)}
+              className={cn("flex min-h-11 items-center rounded-md text-sm font-medium hover:underline", focusRing)}
             >
-              <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               Accueil
             </Link>
           </div>

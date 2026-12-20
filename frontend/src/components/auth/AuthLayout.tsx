@@ -106,8 +106,7 @@ const AuthLayout = ({ title, subtitle, action, photos = "moto", photoSide = "lef
           />
 
           <div className="relative flex items-center justify-between gap-3 text-sm font-medium">
-            <Link to="/" className={`flex min-h-11 items-center gap-2 rounded-full hover:underline ${focusRingLight}`}>
-              <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+            <Link to="/" className={`flex min-h-11 items-center rounded-full hover:underline ${focusRingLight}`}>
               Accueil
             </Link>
             <Link

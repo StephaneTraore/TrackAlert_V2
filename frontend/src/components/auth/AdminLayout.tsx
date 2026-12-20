@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { ArrowLeft, Check, Filter, Search, Shield, X } from "lucide-react";
+import { Check, Filter, Search, Shield, X } from "lucide-react";
 import { Link } from "react-router-dom";
 import routeImg from "@/assets/login/admin-route.webp";
 import { cn } from "@/lib/utils";
@@ -49,9 +49,8 @@ const AdminLayout = ({ title, subtitle, children }: AdminLayoutProps) => (
           </Link>
           <Link
             to="/"
-            className={cn("flex min-h-11 items-center gap-2 rounded-md text-sm font-medium hover:underline", focusRing)}
+            className={cn("flex min-h-11 items-center rounded-md text-sm font-medium hover:underline", focusRing)}
           >
-            <ArrowLeft className="h-4 w-4" aria-hidden="true" />
             Accueil
           </Link>
         </div>
